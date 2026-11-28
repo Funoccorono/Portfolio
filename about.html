@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Sari Halonen’s background in game programming, technology, and digital art.">
+    <title>About Me | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero about-hero" aria-labelledby="about-heading">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1 id="about-heading">About Me</h1>
+                    <p class="hero-lead">I turn ideas into projects through game programming, digital art, and hands-on work with hardware.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="contact-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <div class="container section about-sections">
+            <section class="about-profile" aria-labelledby="hello-heading">
+                <div class="about-copy">
+                    <h2 id="hello-heading">Hello!</h2>
+                    <p>I’m Sari Halonen. My background is in information technology, with a focus on game programming. I enjoy combining programming and visual work, from prototyping game mechanics to creating 3D models and digital illustrations.</p>
+                    <p>I also enjoy building PCs and finding out how the hardware and software fit together.</p>
+                </div>
+                <img class="about-profile-image" src="about-dog.webp" width="820" height="1110" alt="A white dog sitting among autumn leaves" loading="lazy">
+            </section>
+
+            <section class="about-panel about-journey" aria-labelledby="journey-heading">
+                <div class="about-copy">
+                    <h2 id="journey-heading">My Journey</h2>
+                    <p>During my game programming studies at Xamk, I worked on prototypes and team projects. Game jams gave me a chance to contribute to code, 3D art, and the work of bringing them together in Unity.</p>
+                    <p>I’ve also been exploring IT operations and data center technology, alongside personal projects and an interest in Linux and home servers.</p>
+                </div>
+                <img class="about-journey-image" src="contact-lake.webp" width="900" height="750" alt="" loading="lazy">
+            </section>
+
+            <div class="about-details-grid">
+                <section class="about-panel about-copy" aria-labelledby="interests-heading">
+                    <h2 id="interests-heading">Interests</h2>
+                    <p>I like moving between creative and technical work. Making a game can involve programming, design, and art in the same project.</p>
+                    <p>My main interests include game development, PC hardware, 3D modeling, and digital illustration.</p>
+                </section>
+
+                <section class="about-panel" aria-labelledby="education-heading">
+                    <h2 id="education-heading">Education</h2>
+                    <div class="education-list">
+                        <div class="education-item">
+                            <h3>Information Technology (B.Eng.)</h3>
+                            <p>South-Eastern Finland University of Applied Sciences (Xamk)</p>
+                            <p>Game programming · Graduated <time datetime="2024">2024</time></p>
+                        </div>
+                        <div class="education-item">
+                            <h3>Data Center Fundamentals (15 ECTS)</h3>
+                            <p>Ekami · Vocational Qualification in Electrical and Automation Engineering</p>
+                            <p>In progress · <time datetime="2026">2026</time></p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="about-connect" aria-labelledby="connect-heading">
+                <div class="about-connect-copy">
+                    <div class="about-copy">
+                        <h2 id="connect-heading">Let’s Connect</h2>
+                        <p>Have a question about my work or an idea for a project? I’d like to hear from you.</p>
+                    </div>
+                    <a class="button" href="contact.html">Get in touch</a>
+                </div>
+                <img class="about-connect-image" src="portfolio-workspace.webp" width="1440" height="960" alt="" loading="lazy">
+            </section>
+        </div>
+    </main>
+</body>
+</html>

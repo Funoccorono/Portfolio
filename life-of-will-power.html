@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project report for The Life of Will Power.">
+    <title>The Life of Will Power | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+    <script src="image-viewer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container section project-report-page" id="main" lang="fi">
+        <a class="text-link project-back" href="projects.html"><span aria-hidden="true">←</span> Kaikki projektit</a>
+        <h1>The Life of Will Power</h1>
+
+        <section class="report-section">
+            <div>
+                <p> Raportti Xamk Game Jam II aikana tehdystä pelistä </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Jamin ja pelin teema</h2>
+                <p> Jamin teemana oli 'willpower'. Päädyimme tiimin kesken ottamaan teeman melko kirjaimellisesti ja pelin päähenkilön nimeksi tuli '"Will Power'. Peli koostuu kolmesta (kahdesta) pienemmästä projektista, joista yksi oli kahden tiimiläisen yhteistyönä tekemä ja kaksi muuta yksittäisten tiimiläisten tuotoksia. Yksi ei ehtinyt valmistua, joten sitä ei voitu sisällyttää lopulliseen peliin. Itse olin osana kahden hengen tiimiä. <br>
+                    <br> Ensimmäinen osa on melko utopistinen kuvaus päähenkilön "syntymästä", joka aikajaksoltaan osuu jonnekin aikaan ennen henkilöän syntymää. Will haluaisi olla 3D-objekti ja pelissä kävellään ympäri 3D-maailmassa juttelemassa billboardeina toteutetuille 2D-hahmoille. Kun kaikilta kentällä olevilta hahmoille on juteltu, peliin spawnaa leijuvia velhoja, jotka pelaajan tulee päihittää. Pelin idea on melko vaikea selittää ja alempana onkin linkki koko pelin läpipeluuvideoon. </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Tekniset jutut</h2>
+            <table>
+                <tr>
+                    <th>Pelimoottori</th>
+                    <td>Unity 2021.3.8f1</td>
+                </tr>
+                <tr>
+                    <th>Alusta</th>
+                    <td>PC/WebGL</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="report-section">
+            <h2>Grafiikkatyyli</h2>
+            <p> Low-pony 3D-maailma + 2D-billboard-hahmot, kamerassa filter joka saa grafiikat muistuttamaan PS1-aikaisia grafiikoita. 3D-mallit on tosiasiassa melko hirveän näköisiä mutta filtteri saa pelin näyttämään paljon paremmalta, kuin miltä se ilman filtteriä näyttäisi. Peliin lisättiin myös sumu jottei pelaaja näkisi koko pienehköä pelimaailmaa kerralla ja se sopi muutenkin pelin tyyliin. </p>
+            <br>
+            <p class="report-caption">Vasemmalla pelinäkymä ilman filtteriä ja sumun kanssa, oikealla filtterillä sekä sumun kanssa. Klikkaa kuva suuremmaksi.</p>
+            <a class="report-image-link" href="will-power-collab.png" data-image-viewer="">
+                <img src="will-power-collab.png" class="report-image" alt="Pelinäkymän eri versiot." loading="lazy">
+            </a>
+        </section>
+
+        <section class="report-section">
+            <h2>Projektin toteutus</h2>
+            <p> Pelin suunnitteluun osallistui tottakai molemmat peliä työstävät ja suunnittelua tehtiin jonkin verran koko jamin ajan. Pelille ei mitään kovin hyvää suunnitelmaa alun perin edes ollut, mutta jamin edetessä peli alkoi pikkuhiljaa muovautua johonkin suuntaan, josta sitä oli mukava kehittää eteenpäin. Ideoita heiteltiin sitä mukaan, kun niitä tuli mieleen ja yhdessä mietittiin ja päätettiin toteutetaanko kyseinen idea vai ei. Peli toteutettiin melko tiiviissä yhteistyössä työparin kanssa mutta molemmilla oli myös selvästi toisen hommista erillään olevia vastuualueita. Työparini hoiti kaikki 2D-taiteen, kun taas itse tein kaikki tarvittavat 3D-mallit tekstuureineen ja asettelin niitä pelimaailmaan. Koodaamiseen osallistuivat molemmat eikä koodattavia skriptejä jaettu mitenkään järjestelmällisesti vaan koodattiin mitä juuri sillä hetkellä tarvittiin. <br>
+                <br> Tämä oli ensimmäinen Game Jamini ja kokemus oli erittäin positiivinen. Lopputuote ei tietenkään jamipelinä ole mikään viimeistelty tuotos, mutta oli hauskaa voida laittaa kaikenmoisia ehkä tyhmiäkin ideoita peliin. Harvemmin ns. kunnollisissa projekteissa voi heitellä hyvin kokeellisia ominaisuuksia peliin sitä mukaa mitä haluaa juuri sillä hetkellä kokeilla ja tämä jamipeli oli sellaiseen hommaan oikein erinomainen projekti. </p>
+            <br>
+            <p class="report-caption">Pelimaailma koostuu 9-laatasta, joista pelaaja voi liikkua vain keskimmäisellä. Klikkaa kuva suuremmaksi.</p>
+            <a class="report-image-link" href="will-power-terrain.png" data-image-viewer="">
+                <img src="will-power-terrain.png" class="report-image" alt="Pelimaailma koostuu 9-laatasta, joista pelaaja voi liikkua vain keskimmäisellä." loading="lazy">
+            </a>
+        </section>
+
+        <section class="report-section">
+            <h2>Ongelmia</h2>
+            <p> Jamille tyypillisesti aika meinasi tietenkin loppua kesken ja viimehetken muutoksia tehdessä alkoi olla jo kiire. Suurin ongelma kuitenkin oli se miten erilaiselta valaistus näytti sumun kanssa buildatussa pelissä verrattuna editoriin. Tälle syyksi paljastui se, ettei valaistusta missään vaiheessa "bakettu" jossa tuntui sillä hetkellä kestävän ikuisuus. Peli kuitenkin saatiin "valmiiksi" ajoissa ja jamipelin tiedostoa pystyi vielä ajan loppumisen jälkeen muokkaamaan onneksi sillä siihen oli pelien yhdistämisestä johtuen eksynyt pari pientä bugia. </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Video</h2>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/C3n-h5TsVa4" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Käytetyt tutoriaalit ja lähteet</h2>
+                <table>
+                    <tr>
+                        <th>Lähde</th>
+                        <th>Tutoriaalin käyttötarkoitus</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="https://youtu.be/Sru8XDwxC3I">'Thomas Friday' Youtube-tutoriaali</a>
+                        </td>
+                        <td>Pixelated look in Unity</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="container report-footer">
+        <span>Copyright © 2023 Sari Halonen</span>
+        <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
+    </footer>
+
+    <dialog class="image-viewer" aria-labelledby="image-viewer-title" lang="fi">
+        <div class="image-viewer-panel">
+            <div class="image-viewer-header">
+                <h2 id="image-viewer-title">Kuva</h2>
+                <a class="text-link image-viewer-original" target="_blank" rel="noopener">Avaa alkuperäinen</a>
+                <button class="image-viewer-close" type="button" aria-label="Sulje kuva" autofocus><span aria-hidden="true">×</span></button>
+            </div>
+            <div class="image-viewer-image">
+                <img alt="">
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

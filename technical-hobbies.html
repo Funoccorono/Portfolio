@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio technical hobbies and hands-on projects.">
+    <title>Technical Hobbies | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html" aria-current="page">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero technical-hero" aria-labelledby="technical-heading">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1 id="technical-heading">Technical Hobbies</h1>
+                    <p class="hero-lead">PC building, home servers, and small experiments with hardware and software.</p>
+                    <div class="technical-actions">
+                        <a class="button" href="projects.html">Explore projects</a>
+                        <a class="button button-outline" href="#pc-building">Learn more</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="portfolio-workspace.webp" width="1440" height="960" alt="" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <div class="container section technical-sections">
+            <section class="technical-feature" id="pc-building" aria-labelledby="hardware-heading">
+                <div class="technical-copy">
+                    <h2 id="hardware-heading">Hardware Knowledge</h2>
+                    <p>Building a PC starts with choosing parts that suit the workload and work together. The build itself brings in cable routing, airflow, and checking that the system is stable.</p>
+                    <p>Future build notes can document the parts list, assembly, and what changed after testing.</p>
+                </div>
+                <img class="technical-photo hardware-photo" src="hobbies-hardware.webp" width="1200" height="800" alt="Graphics card, processor, and memory laid out on a work mat" loading="lazy">
+            </section>
+
+            <section class="technical-feature technical-band" id="home-server" aria-labelledby="server-heading">
+                <div class="technical-copy">
+                    <h2 id="server-heading">Turning an Old Laptop into a Home Server</h2>
+                    <p>An old laptop can be a starting point for a small home server. This example covers the questions a build log could answer, from choosing a Linux distribution to deciding which services to run.</p>
+                    <p>Setup notes can track storage, power settings, and how the machine behaves when it runs with the lid closed.</p>
+                </div>
+                <div class="server-photos">
+                    <img class="technical-photo" src="hobbies-server.webp" width="900" height="600" alt="Older laptop displaying a Linux terminal" loading="lazy">
+                    <img class="technical-photo" src="hobbies-laptop.webp" width="780" height="520" alt="Close-up of the ports and vent on a closed laptop" loading="lazy">
+                </div>
+            </section>
+
+            <section class="technical-topics" aria-labelledby="topics-heading">
+                <div class="technical-copy">
+                    <h2 id="topics-heading">Topics I Explore</h2>
+                    <p>Areas for notes, experiments, and things to try next.</p>
+                </div>
+                <ul class="technical-tags" aria-label="Technical topics">
+                    <li>PC Hardware</li>
+                    <li>Home Servers</li>
+                    <li>Linux</li>
+                    <li>System Setup</li>
+                </ul>
+            </section>
+
+            <section class="technical-band technical-experiments" aria-labelledby="experiments-heading">
+                <div class="experiments-intro">
+                    <div class="technical-copy">
+                        <h2 id="experiments-heading">Recent Experiments</h2>
+                        <p>Space for smaller tests and work in progress.</p>
+                    </div>
+                    <img class="technical-photo experiments-photo" src="hobbies-experiments.webp" width="900" height="600" alt="" loading="lazy">
+                </div>
+                <div class="experiment-grid">
+                    <article id="electronics">
+                        <h3>Electronics</h3>
+                        <p>Circuit ideas and small hardware tests.</p>
+                    </article>
+                    <article id="3d-modeling">
+                        <h3>3D Modeling</h3>
+                        <p>Studies in shape, materials, and scale.</p>
+                    </article>
+                    <article id="creative-coding">
+                        <h3>Creative Coding</h3>
+                        <p>Small tools and visual programming experiments.</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

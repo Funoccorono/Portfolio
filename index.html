@@ -1,44 +1,156 @@
-<!DOCTYPE html>
-<html lang="fi">
+<!doctype html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Sari Halosen portfolio. Peliprojekteja, 3D-mallinnusta ja kuvitusta.">
-    <title>Sari Halonen | Portfolio</title>
-    <link rel="stylesheet" href="landing.css">
+    <meta name="description" content="Portfolio introduction, projects, art, and technical hobbies.">
+    <title>Portfolio | Home</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
 </head>
 <body>
-    <div class="page">
-        <header class="site-header">
-            <a class="wordmark" href="index.html">Sari Halonen</a>
-            <nav aria-label="Päävalikko">
-                <a href="projects.html">Projektit</a>
-                <a href="art.html">Taide</a>
-                <a href="contact.html">Yhteystiedot</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="#technical-hobbies">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
             </nav>
-        </header>
 
-        <main class="hero">
-            <div class="intro">
-                <p class="status">Peliohjelmointi · 3D · Kuvitus</p>
-                <h1>Portfolio<br><em>uudistuu.</em></h1>
-                <p class="description">Päivitän portfoliotani. Sillä välin voit tutustua peliprojekteihini ja kuvituksiini.</p>
-                <a class="button" href="projects.html">Tutustu projekteihin</a>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="intro-heading">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1 id="intro-heading">Portfolio introduction</h1>
+                    <p class="hero-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel augue interdum feugiat.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <a class="button" href="contact.html">Contact</a>
+                </div>
+                <div class="hero-image">
+                    <img src="portfolio-workspace.webp" width="1440" height="960" alt="" fetchpriority="high">
+                </div>
             </div>
+        </section>
 
-            <figure class="feature">
-                <img src="cottage_3d_models.png" width="1153" height="643" alt="Mökin 3D-mallinnettu sisätila, jossa on takka ja punaruutuinen vuode">
-                <figcaption>
-                    <a href="GrandmasCottage.html">Grandma’s Cottage</a>
-                    <span>3D-mallinnus</span>
-                </figcaption>
-            </figure>
-        </main>
+        <section class="section" aria-labelledby="portfolio-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="portfolio-heading">Featured projects</h2>
+                    <a class="text-link" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="split-section">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus.</p>
+                    <div class="collection-grid">
+                        <article class="collection-card">
+                            <div class="collection-image">
+                                <img src="cottage-3d-models.png" width="1153" height="643" alt="" loading="lazy">
+                                <span class="collection-tag">Game · 3D Modeling</span>
+                            </div>
+                            <div class="collection-copy">
+                                <h3>Game Project</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                <a class="text-link" href="grandmas-cottage.html">View project <span aria-hidden="true">→</span></a>
+                            </div>
+                        </article>
+                        <article class="collection-card">
+                            <div class="collection-image">
+                                <img src="autumn-deer.png" width="1750" height="1000" alt="" loading="lazy">
+                                <span class="collection-tag">Art · Low Poly</span>
+                            </div>
+                            <div class="collection-copy">
+                                <h3>Art</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                <a class="text-link" href="art.html">View art <span aria-hidden="true">→</span></a>
+                            </div>
+                        </article>
+                        <article class="collection-card">
+                            <div class="collection-image">
+                                <img class="hobbies-image" src="portfolio-workspace.webp" width="1440" height="960" alt="" loading="lazy">
+                                <span class="collection-tag">Hardware · PC Building</span>
+                            </div>
+                            <div class="collection-copy">
+                                <h3>PC Build</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                <a class="text-link" href="technical-hobbies.html#pc-building">View project <span aria-hidden="true">→</span></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <footer class="site-footer">
-            <span>© Sari Halonen</span>
-            <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
-        </footer>
-    </div>
+        <section class="section hobbies" id="technical-hobbies" aria-labelledby="hobbies-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="hobbies-heading">Technical hobbies</h2>
+                    <a class="text-link" href="technical-hobbies.html">Explore all technical hobbies <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="split-section">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel augue interdum feugiat.</p>
+                    <div class="hobbies-grid">
+                        <article class="hobby-card">
+                            <h3>PC Building</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </article>
+                        <article class="hobby-card">
+                            <h3>Electronics</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </article>
+                        <article class="hobby-card">
+                            <h3>3D Modeling</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </article>
+                        <article class="hobby-card">
+                            <h3>Creative Coding</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-heading">
+            <div class="container about-inner">
+                <div class="portrait-placeholder" aria-hidden="true">Portrait placeholder</div>
+                <div class="about-copy">
+                    <h2 id="about-heading">About me</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse faucibus interdum posuere lorem ipsum dolor sit amet. Integer vitae justo vel augue interdum feugiat.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod, felis vitae convallis dignissim, ligula dolor consequat nibh, vitae tincidunt erat risus ut lectus.</p>
+                </div>
+                <div class="background">
+                    <h3>Background</h3>
+                    <dl>
+                        <dt>Experience</dt>
+                        <dd>Lorem ipsum dolor sit amet.</dd>
+                        <dt>Education</dt>
+                        <dd>Lorem ipsum dolor sit amet.</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

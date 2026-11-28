@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project report for HearthBound.">
+    <title>HearthBound | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+    <script src="image-viewer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container section project-report-page" id="main" lang="fi">
+        <a class="text-link project-back" href="projects.html"><span aria-hidden="true">←</span> Kaikki projektit</a>
+        <h1>HearthBound</h1>
+
+        <section class="report-section">
+            <div>
+                <p> Raportti kevään 2023 Xamk Game Jamin aikana tehdystä pelistä </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Jamin teema</h2>
+                <p> Jamin teemaksi arvottiin kaksi korttia ja peliin oli tarkoitus sisällyttää jotain molemmista korteista. </p>
+                <br>
+                <div class="report-image-pair">
+                    <div>
+                        <p class="report-caption">1. kortti</p>
+                        <a class="report-image-link" href="hearth-bound-card-1.png" data-image-viewer="">
+                            <img src="hearth-bound-card-1.png" class="report-image" alt="1. kortti" loading="lazy">
+                        </a>
+                    </div>
+                    <div>
+                        <p class="report-caption">2. kortti</p>
+                        <a class="report-image-link" href="hearth-bound-card-2.png" data-image-viewer="">
+                            <img src="hearth-bound-card-2.png" class="report-image" alt="2. kortti" loading="lazy">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Tekniset jutut</h2>
+            <table>
+                <tr>
+                    <th>Pelimoottori</th>
+                    <td>Unity 2020.3.26f1</td>
+                </tr>
+                <tr>
+                    <th>Alusta</th>
+                    <td>PC</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="report-section">
+            <h2>Grafiikkatyyli</h2>
+            <p> Yhdistelmä 2D-pikseligraiikkaa ja 3D-grafiikkaa. </p>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Pelin idea</h2>
+                <p> Pelin ideana on toteuttaa "tilauksia" joissa määritellään kunkin ominaisuuden määrä. Tilaukset on satunnaisesti generoituja ja osa niistä on vaikeampia ja osa taas helpompia. Pelaajan tulee noppia heittämällä yrittää saada ominaisuuksien pisteet mahdollisimman lähelle tilauksessa määriteltyä ja saa tästä pisteitä sen mukaan miten lähelle pyydettyjä pisteitä pelaaja pääsee. <br>
+                    <br> Noppia voi heittää niin monta kuin haluaa kunhan niitä vain riittää pöydällä ja jokaisen tilauksen jälkeen pelaaja voi valita uusia noppia niin, että niitä on jälleen yhteensä kuusi. Peli jatkuu käytännössä ikuisesti eikä peliin ole rakennettu mitään erityistä voittoehtoa. </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Projektin eteneminen ja oma osuuteni</h2>
+            <p> Kuten muisstakin jameissa, projekti aloitettiin suunnittelemalla koko tiimin voimin millainen peli halutaan toteuttaa ja miten teemaa halutaan hyödyntää. Pelin idea jäi hieman huteraksi ja huolellisemmalla suunnittelulla olisi ehkä päästy selkeämpään ideaan. Yksi tiimin jäsenistä halusi harjoitella pikseliarttia joten grafiikkatyyliin haluttiin tämän takia sisällyttää pikselikuvia. Koko peli olisi periaatteessa voinut olla pikseligrafiikkaa mutta pelissä olevista nopista haluttiin hieman interaktiivisempia kuin mitä 2D-nopista lyhyessä ajassa pystyisi tekemään joten ne päädytttiin tekemään 3D-malleina ja kameraan laitettiin pikselifiltteri. <br>
+                <br> Tiimissä oli toisinsanoen yksi jäsen joka teki pelkästään pikselitaidetta suunnitteluun osallistumisen lisäksi ja kaksi muuta jäsentä työskenteli Unityn kanssa. Itse tein jonkin verran hommia koodin kanssa, hieman taidepuolen juttuja kuten noppien 3D-malli ja UI-assetteja mutta eniten aikaa kului Unityn editorin puolella. Asettelin pelinäkymää ja yhdistelin 2D ja 3D-assetteja niin, että ne näkyvät kamerassa nätisti. 3D ja 2D-näkymien yhdistely osoittautui yllättävän vaikeaksi mutta lopulta peli saatiin näyttämään ihan kivalta. Efektien tasoa säädin myös melko pitkään, noppien haluttiin näyttävän pikselisiltä mutta silmäluvuista piti kuitenkin saada helposti selvää. Ääniefektien tekemistä itse harkittiin mutta päädyin kuitenkin etsimään ilmaiseksi saatavilla olevat ääniefektit, joiden tekijät on merkattu pelin credits-osioon. </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Video</h2>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VqpdVzBaQ5M?si=e5VrMnBA-quvPdpv" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="container report-footer">
+        <span>Copyright © 2023 Sari Halonen</span>
+        <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
+    </footer>
+
+    <dialog class="image-viewer" aria-labelledby="image-viewer-title" lang="fi">
+        <div class="image-viewer-panel">
+            <div class="image-viewer-header">
+                <h2 id="image-viewer-title">Kuva</h2>
+                <a class="text-link image-viewer-original" target="_blank" rel="noopener">Avaa alkuperäinen</a>
+                <button class="image-viewer-close" type="button" aria-label="Sulje kuva" autofocus><span aria-hidden="true">×</span></button>
+            </div>
+            <div class="image-viewer-image">
+                <img alt="">
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

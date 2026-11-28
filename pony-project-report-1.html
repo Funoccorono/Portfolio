@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project report for Ponipeli - 1. väliraportti.">
+    <title>Ponipeli - 1. väliraportti | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+    <script src="image-viewer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container section project-report-page" id="main" lang="fi">
+        <a class="text-link project-back" href="projects.html"><span aria-hidden="true">←</span> Kaikki projektit</a>
+        <h1>Ponipeli - 1. väliraportti</h1>
+
+        <section class="report-section">
+            <div>
+                <div class="report-links">
+                    <div>
+                        <a href="pony-project.html" class="button">Suunnitelma</a>
+                    </div>
+                    <div>
+                        <a href="pony-project-report-1.html" class="button">1. väliraportti</a>
+                    </div>
+                </div>
+                <p> Väliraportti hevospeliprojektista. </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Projektin aloitus</h2>
+            <p> Aloitin projektin importtaamalla hevosmallin animaatioineen ja tekstuureineen Unityyn ja implementoin yksinkertaisen liikkumissysteemin. Tämän jälkeen mallinsin yksinkertaisen esteen ja aloin miettimään miten voisi helpoiten toteuttaa esteen puomien tippumisen mahdollisimman "realistisesti". Päädyin lisäämään hevosen jalkoihin colliderit ja esteen puomille omansa. Puomi ei varsinaisesti ole kiinni missään, se on vain asetettu esteessä olevien kiinnikkeiden päälle ja se tippuu jo pienestä kosketuksesta. Ensimmäinen ongelma jonka kohtasin esteiden kanssa oli se, miten pelaaja pystyi potkimaan puomeja sen jälkeen, kun ne olivat jo maahan tippuneet. Tämä ei muuten olisi ongelma, mutta asetuksista riippuen ne joko lähtevät salamannopeasti taivaanrantaa kohti tai hidastavat pelaajan liikkumista. Ratkaisuksi tähän kehittelin koodin, joka poisti pelaajan ja puomin välisen collisionin, kun puomiin oli kerran osuttu. Näin puomi jäi esteeltä tiputtuaan paikoilleen, eikä estä pelaajan liikkeitä tai lähde lentämään kentältä. </p>
+        </section>
+
+        <section class="report-section">
+            <h2>3D-mallin visuaalinen päivitys</h2>
+            <p> Olen jo jonkin aikaa halunnut opetella 3D-sculptausta ja ns. game-ready 3D-mallin tekoa. Vapaa-ajalla olen jonkin verran Zbrushilla sculptaillut mutta kyseinen ohjelma on ilman opiskelijalisenssiä melko hinnakas, varsinkin kun sitä käyttää vain muutaman kerran, sekä myös melko työläs opeteltava. Tätä projektia varten otin tavoitteeksi saada Blenderillä aikaiseksi mallin, josta voisin baketa (engl. baking) normal mapin korkearesoluutioisesta mallista ja käyttää sitä alhaisen resoluution mallissa tuomaan lisää yksityiskohtia. Blenderissä pystyin helposti aiemman kokemuksen avulla tekemään korkearesoluutioisesta mallista pienempiresoluutioisen version käyttäen pelkästään neliöitä. Tämä prosessi vaati hieman opettelua, mutta neliöiden käytössä on se etu, että resoluutiota voi helposti lisätä tarvittaessa. <br>
+                <br> Mallinnuksen jälkeen oli vuorossa animointi ja päädyin käyttämään Blenderin Rigify-lisäosan sisältämää hevosen luurankoa animointiin. Oman luurangon tekeminen olisi kyllä kiinnostanut, mutta se on melko työläs prosessi erityisesti, jos haluaa huolella tehdä oikeasti hyvän luurangon. Rigify ei oikeasti ole tarkoitettu pelien tekoon ja siinä on todella paljon luita, mikä tekee siitä todennäköisesti hieman turhan raskaan. Lisäksi luurangon hierarkian kanssa tuli ongelmia, kun animaatiot piti saada siirrettyä Unityyn. <img src="unity-import.png" class="report-image" alt="Luurangon hierarkian ongelmia Unityyn importatessa." loading="lazy"> En ollut aluksi varma, mistä ongelmat johtuivat ja ongelman lähteen selvittämiseen kului yllättävän paljon aikaa. Blenderissä kaikki näytti aina olevan kunnossa ja ongelmat ilmenivät vain Unityyn vietäessä, joten se vaikeutti ongelman diagnosointia huomattavasti. Luiden hiararkiaa päädyin tutkimaan tarkemmin vasta useamman tunnin troubleshoottaamisen jälkeen ja sekin oli sattumaa, että törmäsin videoon, jossa oli hieman vastaavanlaista ongelmaa, joskin ei kuitenkaan ihan sitä mitä etsin. Viereisessä kuvassa on nähtävissä kuvankaappaus Unitystä, jossa osa luurangosta liikkuu ihan oikein eteenpäin, mutta osa jää liian taakse jumittamaan tai ei liiku ollenkaan. Ongelma ei kuitenkaan koskenut läheskään kaikkia animaatioita, mikä ei taas omalta osaltaan ainakaan helpottanut ongelman selvittämistä. Ongelma kaiken lisäksi tuntui toisinaan korjautuvan vain muuttamalla Unityn import-asetuksia, mutta näin ei kuitenkaan ollut. Olikin todella huojentavaa löytää ongelmaan oikea ratkaisu monen tunnin selvitystyön jälkeen. </p>
+            <br>
+            <p class="report-caption">Hevosmalli Rigify-luurankonsa (armature) kanssa Blenderissä.</p>
+            <img src="horse-armature.png" alt="Hevosmalli Rigify-luurankonsa (armature) kanssa Blenderissä." loading="lazy" class="report-image">
+            <br>
+            <div class="report-image-pair">
+                <div>
+                    <p class="report-caption">Päivitetty hevosen 3D-malli ilman normal mappia. Klikkaa kuva suuremmaksi.</p>
+                    <a class="report-image-link" href="horse-no-normal.png" data-image-viewer="">
+                        <img src="horse-no-normal.png" class="report-image" alt="Päivitetty hevosen 3D-malli ilman normal mappia." loading="lazy">
+                    </a>
+                </div>
+                <div>
+                    <p class="report-caption">Päivitetty hevosen 3D-malli normal mapin kanssa. Klikkaa kuva suuremmaksi.</p>
+                    <a class="report-image-link" href="horse-with-normal.png" data-image-viewer="">
+                        <img src="horse-with-normal.png" class="report-image" alt="Päivitetty hevosen 3D-malli normal mapin kanssa." loading="lazy">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Custom shader</h2>
+            <p> Halusin hevoselle edes jotenkin realistisesti toimivan valoefektin turkkiin. Törmäsin sattumalta Youtube-videoon, jossa esiteltiin Unity Asset Storessa myynnissä olevaa pakettia eikä edes varsinaisesti liittynyt aiheeseen. Tässä videossa pisti silmään kuitenkin melko realistisesti toimiva valaistus nimenomaan videolla näkyvässä hevosmallissa ja aloin pohtimaan ja etsimään tietoa miten voisin vastaavan toteuttaa itse. Meinasin vaihtaa render pipelinen HDRP:hen (High Resolution Render Pipeline), sillä siinä on sisäänrakennettuna ihan Unityn omissakin shaddereissa "anisotropic specular highligts. Tämän efektin olin todennut tiedonhaun kautta tuottavan sellaisen efektin millaista olin etsimässä. HDRP ei ollut kuitenkaan omaan käyttööni sopiva ja onnistuinkin löytämään Youtubesta erään käyttäjän itse tekemän URP:lle (Universal Render Pipeline) tarkoitetun shader subgraafin, joka tuotti haluamani lopputuloksen. Shader graafin johon subgraafi asetetaan jouduin toki itse luomaan ja se vaati hieman säätöä, mutta onnistuin kuitenkin pääsemään omaa silmää miellyttävään lopputulokseen. </p>
+            <br>
+            <p class="report-caption">Päivitetty malli vietynä Unityyn custom shaderin kanssa. Klikkaa kuva suuremmaksi.</p>
+            <a class="report-image-link" href="horse-in-unity.png" data-image-viewer="">
+                <img src="horse-in-unity.png" class="report-image" alt="Päivitetty malli vietynä Unityyn custom shaderin kanssa." loading="lazy">
+            </a>
+        </section>
+
+        <section class="report-section">
+            <h2>Harja ja häntä</h2>
+            <p> Harjaa ja häntää en halunnut manuaalisesti animoida, joten aluksi kokeilin käyttää Unityn cloth-simulaatiota. Se toimi jotenkin mutta oli todella vaikea käyttää. Samassa video josta sain inspiraation valaistukseen, oli käytetty Magica Cloth -nimistä asset pakettia Unityn storesta. Olen joskus jostain Humble Bundlesta tullut sen hankkineeksi, joten päätin seuraavaksi kokeilla sitä. Simulaation asettaminen häntään sekä harjaan on huomattavasti helpompaa kuin Unityn cloth-simulaation ja vaikka asetukset ovat vielä ihan mitä sattuu ja collidereitakin puuttuu ainakin kaulasta, toimii hännän ja harjan simulaatio suhteellisen hyvin. </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Video</h2>
+            <p> Videossa näkyy hyvin, miten hevosesta heijastuu valo custom shaderin johdosta. Videossa on esitelty myös tähän mennessä tehdyt animaatiot, joista osa on hieman keskeneräisiä. Harjan ja hännän simulaatio on nähtävissä myös, harja menee kaulasta läpi toistaiseksi, sillä kaulassa ei ole yhtäkään collideria. Olin ne kerran asettanut, mutta exporttasin mallin Blenderistä vahingossa pelkkänä luurankona, joten kaikki Unityn komponentit jotka oli itse 3D-malliin liitetty, menivät siinä samalla. <br>
+                <br> Ympäristö on toteutettu sekin Humble Bundlesta ostetulla asset paketilla. Ympäristön mallintamiseen menisi turhaan aikaa varsinkin, kun saatavilla on todella paljon erittäin kivan näköisiä paketteja. Omistan useamman fantasia-/cartoon-tyylisen paketin, joten piti vain valita parhaiten oman projektin tyyliä vastaava. Paketin nimi on Stylized Fantasy : Forest Environment ja nykyään se on vanhentunut eikä siihen ole saatavilla päivityksiä. Jotkin materiaalit eivät toimi oikein, mutta muokkaamalla Unityn omia materiaaleja puuttuvista sai tarpeeksi kivan näköisiä. </p>
+            <br>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5jJ6eM1HrKI" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Mitä seuraavaksi</h2>
+            <p> Seuraavaksi vuorossa olisi animaatioiden viimeistely ja sen jälkeen pääsenkin työstämään peliin jotain varsinaista estehyppymekaniikkaa. Esteitä tulisi mallintaa useita lisää, mutta ne ovat onneksi melko simppeleitä ja nopeita tehdä. Lisäksi haluaisin muuttaa sen miten hevoshahmo kääntyy maan suuntaisesti; tällä hetkellä se on erittäin tökkiväistä vaikkakin se toimii kyllä ihan niinkuin kuuluukin. </p>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Käytetyt tutoriaalit ja lähteet</h2>
+                <table>
+                    <tr>
+                        <th>Lähde</th>
+                        <th>Tutoriaalin käyttötarkoitus</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="https://www.youtube.com/watch?v=SZmKGUo0oIg">'jinho Lee' Youtube-video</a>
+                        </td>
+                        <td>Anisotropic Specular URP sub graph</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="https://www.youtube.com/watch?v=6uxUTdYKzIw">'Pierrick Picaut' Youtube-tutoriaali</a>
+                        </td>
+                        <td>Blenderin animation curves</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="https://www.youtube.com/watch?v=4WCuMszwM2U">'Blender Secrets' Youtube-tutoriaali</a>
+                        </td>
+                        <td>Baking normal map from multires modifier</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="container report-footer">
+        <span>Copyright © 2023 Sari Halonen</span>
+        <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
+    </footer>
+
+    <dialog class="image-viewer" aria-labelledby="image-viewer-title" lang="fi">
+        <div class="image-viewer-panel">
+            <div class="image-viewer-header">
+                <h2 id="image-viewer-title">Kuva</h2>
+                <a class="text-link image-viewer-original" target="_blank" rel="noopener">Avaa alkuperäinen</a>
+                <button class="image-viewer-close" type="button" aria-label="Sulje kuva" autofocus><span aria-hidden="true">×</span></button>
+            </div>
+            <div class="image-viewer-image">
+                <img alt="">
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

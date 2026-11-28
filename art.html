@@ -1,80 +1,123 @@
-<!DOCTYPE html>
-<html lang="fi">
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Portfolio</title> 
-        <link rel="stylesheet" type="text/css" href="style.css">
-        <script src="https://kit.fontawesome.com/3986bf73f2.js"></script>
-    </head>
-    <body>
-        <script>
-            function onClick(element) {
-                document.getElementById("img").src = element.src;
-                document.getElementById("modal").style.display = "block";
-                document.getElementById("caption").innerHTML = element.alt;
-            }
-        </script>
-        <div class="main_container">
-            <div class="header">
-                <h1>Sari Halonen</h1>
-                <h4>Peliohjelmoinnin opiskelija Kotkasta</h4>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse digital artwork and 3D scenes.">
+    <title>Art Gallery | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+    <script src="art-gallery.js" defer></script>
+    <script src="image-viewer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="art.html" aria-current="page">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="art-heading">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1 id="art-heading">Art Gallery</h1>
+                    <p class="hero-lead">A collection of digital illustrations, character studies, and 3D scenes.</p>
+                    <a class="button" href="#gallery">Browse artwork</a>
+                </div>
+                <div class="hero-image">
+                    <img src="art-workspace.webp" width="1440" height="960" alt="" fetchpriority="high">
+                </div>
             </div>
-            <hr class="top">
-            <div class="flex-container_top">
-                <div class="link">
-                    <a href="index.html" class="button">Etusivu</a>
+        </section>
+
+        <section class="container section" id="gallery" aria-labelledby="gallery-heading">
+            <div class="art-gallery-heading">
+                <h2 id="gallery-heading">Gallery</h2>
+                <div class="category-filters" role="group" aria-label="Filter artwork" hidden>
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="digital" aria-pressed="false">Digital</button>
+                    <button type="button" data-filter="3d" aria-pressed="false">3D</button>
                 </div>
-                <div class="link">
-                    <a href="art.html" class="button">Taide</a>
-                </div>
-                <div class="link">
-                    <a href="projects.html" class="button">Projektit</a>
-                </div>
-                <div class="link">
-                    <a href="contact.html" class="button">Yhteystiedot</a>
-                </div>
+                <p class="art-count" role="status">4 artworks</p>
             </div>
-            <div class="flex-container_bottom">
-                <!--<div class="link">
-                    <a href=""><i class="fab fa-facebook-square"></i></a>
-                </div>
-                <div class="link">
-                    <a href=""><i class="fab fa-twitter"></i></a>
-                </div>
-                <div class="link">
-                    <a href=""><i class="fab fa-instagram"></i></a>
-                </div>-->
-                <div class="link">
-                    <a href="https://www.deviantart.com/funoccorono"><i class="fab fa-deviantart"></i></a>
-                </div>
-            </div>
-            <hr class="bottom">
-            <div class="content">
-                <div class="flex-container">
-                    <div class="column">
-                        <img src="deers.png" onclick="onClick(this)" class="tiny_thumbnail" alt="Henkilökohtainen minimalistisella tyylillä toteutettu prokekti." style="margin: -350px 0px 0px -525px;">
+
+            <div class="art-grid">
+                <article class="art-card" data-category="3d">
+                    <a data-image-viewer class="art-thumbnail" href="autumn-deer.png" aria-labelledby="autumn-deer-title">
+                        <img src="art-thumbnails/autumn-deer.webp" width="540" height="309" alt="Geometric deer among orange trees in an autumn forest" loading="lazy">
+                    </a>
+                    <div class="art-card-copy">
+                        <h3 id="autumn-deer-title">Autumn Deer</h3>
+                        <p>A minimalist woodland scene with warm autumn colors and low-poly forms.</p>
                     </div>
-                    <div class="column">
-                        <img src="concept.png" onclick="onClick(this)" class="tiny_thumbnail" alt="TEKSTIÄ" style="margin: -250px 0px 0px -180px;">
+                </article>
+                <article class="art-card" data-category="digital">
+                    <a data-image-viewer class="art-thumbnail" href="winter-mountains.png" aria-labelledby="winter-mountains-title">
+                        <img src="art-thumbnails/winter-mountains.webp" width="540" height="304" alt="A wolf crossing a snowy ridge beneath a crescent moon" loading="lazy">
+                    </a>
+                    <div class="art-card-copy">
+                        <h3 id="winter-mountains-title">Winter Mountains</h3>
+                        <p>A digital landscape study in cool blues, snow, and moonlight.</p>
                     </div>
-                    <div class="column">
-                        <img src="elder_terraneck.PNG" onclick="onClick(this)" class="tiny_thumbnail" alt="TEKSTIÄ" style="margin: -160px 0px 0px -220px;">
+                </article>
+                <article class="art-card" data-category="digital">
+                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="elder-terraneck.png" aria-labelledby="forest-creature-title">
+                        <img src="art-thumbnails/forest-creature.webp" width="540" height="392" alt="A reclining fantasy creature with blossom-covered antlers and a leafy tail" loading="lazy">
+                    </a>
+                    <div class="art-card-copy">
+                        <h3 id="forest-creature-title">Forest Creature</h3>
+                        <p>A fantasy character study with botanical details.</p>
                     </div>
-                    <div class="column">
-                        <img src="wolvden_1.PNG" onclick="onClick(this)" class="tiny_thumbnail" alt="TEKSTIÄ" style="margin: -180px 0px 0px -80px;">
+                </article>
+                <article class="art-card" data-category="digital">
+                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="wolvden-1.png" aria-labelledby="canine-study-title">
+                        <img src="art-thumbnails/canine-study.webp" width="540" height="508" alt="A seated red-and-white canine with a curled tail" loading="lazy">
+                    </a>
+                    <div class="art-card-copy">
+                        <h3 id="canine-study-title">Canine Study</h3>
+                        <p>A digital animal portrait focused on fur texture and color.</p>
                     </div>
-                </div>
+                </article>
             </div>
-            <div id="modal" class="modal" onclick="this.style.display='none'">
-                <span class="close_button display-topright">&times;</span>
-                <div class="modal-content animate-zoom">
-                    <img id="img">
-                    <div id="caption"></div>
-                </div>
+            <a class="text-link art-profile" href="https://www.deviantart.com/funoccorono">More artwork on DeviantArt</a>
+        </section>
+    </main>
+
+    <dialog class="image-viewer" aria-labelledby="image-viewer-title">
+        <div class="image-viewer-panel">
+            <div class="image-viewer-header">
+                <h2 id="image-viewer-title">Artwork</h2>
+                <a class="text-link image-viewer-original" target="_blank" rel="noopener">Open original</a>
+                <button class="image-viewer-close" type="button" aria-label="Close artwork" autofocus><span aria-hidden="true">×</span></button>
             </div>
-            <div class="footer">
-                Copyright © 2022 Sari Halonen
+            <div class="image-viewer-image">
+                <img alt="">
             </div>
         </div>
-    </body>
+    </dialog>
+</body>
 </html>

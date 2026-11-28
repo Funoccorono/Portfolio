@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project report for Ponipeli-suunnitelma.">
+    <title>Ponipeli-suunnitelma | Portfolio</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+    <script src="image-viewer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <img src="favicon.png" width="32" height="32" alt="">
+                Portfolio
+            </a>
+            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="art.html">Art</a>
+                <a href="technical-hobbies.html">Technical Hobbies</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-sun"></span>
+                </span>
+                <span class="theme-option-face" aria-hidden="true">
+                    <span class="theme-icon-moon"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container section project-report-page" id="main" lang="fi">
+        <a class="text-link project-back" href="projects.html"><span aria-hidden="true">←</span> Kaikki projektit</a>
+        <h1>Ponipeli-suunnitelma</h1>
+
+        <section class="report-section">
+            <div>
+                <div class="report-links">
+                    <div>
+                        <a href="pony-project.html" class="button">Suunnitelma</a>
+                    </div>
+                    <div>
+                        <a href="pony-project-report-1.html" class="button">1. väliraportti</a>
+                    </div>
+                </div>
+                <p> Suunnitelma hevosaiheista simulaattori-/seikkailupeliä varten. </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <div>
+                <h2>Inspiraatio</h2>
+                <p> Toisinaan on tullut pelattua Star Stable Online-nimistä hevosaiheista MMORPG:tä, jonka grafiikkatyyliin kuuluu melko tyylitellyt ja suhteellisen low-poly 3D-mallit. Kyseisen pelin vuoksi olen jo vuosia pyöritellyt mielessäni mahdollisuutta toteuttaa oma hevosaiheinen peli. <br>
+                    <br> Tein joskus vuosia sitten vahvasti tyylitellyn 3D-ponin, jota en missään ole päässyt käyttämään. Animaatioita lisäsin ja korjailin vähän aikaa sitten ja mietiskelin millaiseen peliin sellaista voisi mahdollisesti hyödyntää. Lisäksi jonkin pirteätunnelmaisen ja suhteellisen rennon pelin toteuttaminen voisi olla hyvää vastapainoa RPG-projektille. </p>
+            </div>
+        </section>
+
+        <section class="report-section">
+            <h2>Tekniset jutut</h2>
+            <table>
+                <tr>
+                    <th>Pelimoottori</th>
+                    <td>Unity 2020.3.28f1</td>
+                </tr>
+                <tr>
+                    <th>Alusta</th>
+                    <td>PC</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="report-section">
+            <h2>Grafiikkatyyli</h2>
+            <p> Low-pony, cartoon-shader <br> -Helppo toteuttaa, mallien luominen nopeaa, jos ilmaiseksi saatavilla olevia ei löydy. Cartoon shaderin loin toista projektia varten tutoriaalien pohjalta ja uuteen projektiin siirto on nopea prosessi. </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Pelin idea</h2>
+            <p> Peliin tulee useita eri kenttiä, jotka vaikeutuvat pikkuhiljaa pelaajan edetessä pelissä. Kentät koostuvat esteistä, joiden yli tulee hypätä tietyssä järjestyksessä ja mahdollisimman nopeasti. Esteisiin osuttaessa tulee virhepisteitä (vastaavia kuin esteratsastuksessa) ja kentän lopussa aikaan lisätään pisteiden mukainen määrä sekunteja. <br>
+                <br> Peliin voisi mahdollisesti lisätä free roam-kentän, jossa pelaaja voisi jonkinlaisessa maastossa juoksennella ja esimerkiksi keräillä jotain keräilyesineitä tai ihan vain chillailla. <br>
+                <br> Mikäli inspiraatiota riittää, myös erilaisten hevosten (eri värit, korkeampi nopeus tms.) lisäämistä voisi miettiä. <br>
+                <br>
+            </p>
+            <p class="report-caption">Nopea luonnos pelin UI-elementeistä ja peli-ikkunasta. Klikkaa kuva suuremmaksi.</p>
+            <a class="report-image-link" href="pony-game-concept.png" data-image-viewer="">
+                <img src="pony-game-concept.png" class="report-image" alt="Nopeahko luonnos joistakin UI-elementeistä ja peli-ikkunasta." loading="lazy">
+            </a>
+        </section>
+    </main>
+    <footer class="container report-footer">
+        <span>Copyright © 2022 Sari Halonen</span>
+        <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
+    </footer>
+
+    <dialog class="image-viewer" aria-labelledby="image-viewer-title" lang="fi">
+        <div class="image-viewer-panel">
+            <div class="image-viewer-header">
+                <h2 id="image-viewer-title">Kuva</h2>
+                <a class="text-link image-viewer-original" target="_blank" rel="noopener">Avaa alkuperäinen</a>
+                <button class="image-viewer-close" type="button" aria-label="Sulje kuva" autofocus><span aria-hidden="true">×</span></button>
+            </div>
+            <div class="image-viewer-image">
+                <img alt="">
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
