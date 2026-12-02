@@ -530,6 +530,7 @@ h3 {
 
 .portrait-placeholder {
     display: grid;
+    width: 100%;
     min-height: 13rem;
     aspect-ratio: 1.15;
     place-items: center;

@@ -10,6 +10,12 @@ const pageSize = 9;
 let activeFilter = "all";
 let pageNumber = 1;
 
+function projectDateKey(card) {
+    const year = Number(card.dataset.year);
+    const month = Number(card.dataset.month) || 0;
+    return year ? year * 100 + month : 0;
+}
+
 function renderProjects(focusPage = false) {
     const matching = cards.filter((card) => {
         return activeFilter === "all" || card.dataset.category.split(" ").includes(activeFilter);
@@ -22,7 +28,7 @@ function renderProjects(focusPage = false) {
             return firstName.localeCompare(secondName, "en");
         });
     } else {
-        matching.sort((first, second) => Number(second.dataset.year) - Number(first.dataset.year));
+        matching.sort((first, second) => projectDateKey(second) - projectDateKey(first));
     }
 
     const start = (pageNumber - 1) * pageSize;
