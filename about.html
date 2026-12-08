@@ -18,20 +18,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="art.html">Art</a>
                 <a href="technical-hobbies.html">Technical Hobbies</a>
-                <a href="about.html" aria-current="page">About</a>
+                <a href="about.html" class="is-current">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -39,7 +39,7 @@
     </header>
 
     <main id="main">
-        <section class="hero about-hero" aria-labelledby="about-heading">
+        <section class="hero about-hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="about-heading">About Me</h1>
@@ -52,7 +52,7 @@
         </section>
 
         <div class="container section about-sections">
-            <section class="about-profile" aria-labelledby="hello-heading">
+            <section class="about-profile">
                 <div class="about-copy">
                     <h2 id="hello-heading">Hello!</h2>
                     <p>I’m Sari Halonen. My background is in information technology, with a focus on game programming. I enjoy combining programming and visual work, from prototyping game mechanics to creating 3D models and digital illustrations.</p>
@@ -61,7 +61,7 @@
                 <img class="about-profile-image" src="about-dog.webp" width="820" height="1110" alt="A white dog sitting among autumn leaves" loading="lazy">
             </section>
 
-            <section class="about-panel about-journey" aria-labelledby="journey-heading">
+            <section class="about-panel about-journey">
                 <div class="about-copy">
                     <h2 id="journey-heading">My Journey</h2>
                     <p>During my game programming studies at Xamk, I worked on prototypes and team projects. Game jams gave me a chance to contribute to code, 3D art, and the work of bringing them together in Unity.</p>
@@ -71,13 +71,13 @@
             </section>
 
             <div class="about-details-grid">
-                <section class="about-panel about-copy" aria-labelledby="interests-heading">
+                <section class="about-panel about-copy">
                     <h2 id="interests-heading">Interests</h2>
                     <p>I like moving between creative and technical work. Making a game can involve programming, design, and art in the same project.</p>
                     <p>My main interests include game development, PC hardware, 3D modeling, and digital illustration.</p>
                 </section>
 
-                <section class="about-panel" aria-labelledby="education-heading">
+                <section class="about-panel">
                     <h2 id="education-heading">Education</h2>
                     <div class="education-list">
                         <div class="education-item">
@@ -94,7 +94,7 @@
                 </section>
             </div>
 
-            <section class="about-connect" aria-labelledby="connect-heading">
+            <section class="about-connect">
                 <div class="about-connect-copy">
                     <div class="about-copy">
                         <h2 id="connect-heading">Let’s Connect</h2>

@@ -6,7 +6,6 @@ let imageTrigger;
 
 if (typeof imageViewer.showModal === "function") {
     for (const link of document.querySelectorAll("[data-image-viewer]")) {
-        link.setAttribute("aria-haspopup", "dialog");
         link.addEventListener("click", (event) => {
             if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
                 return;
@@ -15,8 +14,8 @@ if (typeof imageViewer.showModal === "function") {
 
             imageTrigger = link;
             const thumbnail = link.querySelector("img");
-            const label = document.getElementById(link.getAttribute("aria-labelledby"));
-            imageViewerTitle.textContent = label?.textContent ?? thumbnail.alt;
+            const artworkHeading = link.closest(".art-card")?.querySelector("h3");
+            imageViewerTitle.textContent = artworkHeading?.textContent ?? thumbnail.alt;
             enlargedImage.alt = thumbnail.alt;
             enlargedImage.src = link.href;
             originalImageLink.href = link.href;

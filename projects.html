@@ -19,20 +19,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
-                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="projects.html" class="is-current">Projects</a>
                 <a href="art.html">Art</a>
                 <a href="technical-hobbies.html">Technical Hobbies</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -40,7 +40,7 @@
     </header>
 
     <main id="main">
-        <section class="hero" aria-labelledby="projects-heading">
+        <section class="hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="projects-heading">Projects</h1>
@@ -53,14 +53,14 @@
             </div>
         </section>
 
-        <section class="container section" aria-label="Project catalogue">
+        <section class="container section">
             <div class="project-controls" hidden>
-                <div class="category-filters" role="group" aria-label="Filter by category">
-                    <button type="button" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" data-filter="game-jam" aria-pressed="false">Game jams</button>
-                    <button type="button" data-filter="3d" aria-pressed="false">3D</button>
-                    <button type="button" data-filter="prototype" aria-pressed="false">Prototypes</button>
-                    <button type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+                <div class="category-filters">
+                    <button type="button" data-filter="all" class="is-active">All</button>
+                    <button type="button" data-filter="game-jam">Game jams</button>
+                    <button type="button" data-filter="3d">3D</button>
+                    <button type="button" data-filter="prototype">Prototypes</button>
+                    <button type="button" data-filter="hardware">Hardware</button>
                 </div>
                 <div class="project-sort">
                     <label for="project-sort">Sort</label>
@@ -71,7 +71,7 @@
                 </div>
             </div>
 
-            <p class="project-status" role="status"></p>
+            <output class="project-status"></output>
             <div class="collection-grid project-grid" id="project-grid">
                 <article class="collection-card" data-category="game-jam 3d" data-year="2023" data-month="">
                     <div class="collection-image">
@@ -84,7 +84,7 @@
                     <div class="collection-copy">
                         <h2>Grandma’s Cottage</h2>
                         <p>A 3D platformer built by a team of six for Global Game Jam 2023.</p>
-                        <a class="text-link" href="grandmas-cottage.html" aria-label="View project for Grandma’s Cottage">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="grandmas-cottage.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="game-jam" data-year="2023" data-month="">
@@ -98,7 +98,7 @@
                     <div class="collection-copy">
                         <h2>HearthBound</h2>
                         <p>A game built during the spring 2023 Xamk Game Jam.</p>
-                        <a class="text-link" href="hearth-bound.html" aria-label="View project for HearthBound">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="hearth-bound.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="3d prototype" data-year="">
@@ -112,7 +112,7 @@
                     <div class="collection-copy">
                         <h2>RPG Project</h2>
                         <p>A sandbox for prototyping RPG mechanics, character animation, and cel shading.</p>
-                        <a class="text-link" href="rpg-project.html" aria-label="View project for RPG Project">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="rpg-project.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="3d prototype" data-year="">
@@ -126,7 +126,7 @@
                     <div class="collection-copy">
                         <h2>Pony Game</h2>
                         <p>A horse-themed adventure and simulation game concept.</p>
-                        <a class="text-link" href="pony-project.html" aria-label="View project for Pony Game">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="pony-project.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="game-jam 3d" data-year="">
@@ -140,7 +140,7 @@
                     <div class="collection-copy">
                         <h2>The Life of Will Power</h2>
                         <p>A game made for Xamk Game Jam II, featuring a 3D world and 2D characters.</p>
-                        <a class="text-link" href="life-of-will-power.html" aria-label="View project for The Life of Will Power">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="life-of-will-power.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="prototype" data-year="">
@@ -154,7 +154,7 @@
                     <div class="collection-copy">
                         <h2>Juicy Platformer</h2>
                         <p>A platformer prototype developed as a group for a school cultural event.</p>
-                        <a class="text-link" href="juicy-platformer.html" aria-label="View project for Juicy Platformer">View project <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="juicy-platformer.html">View project →</a>
                     </div>
                 </article>
                 <article class="collection-card" data-category="prototype 3d" data-year="">
@@ -168,11 +168,11 @@
                     <div class="collection-copy">
                         <h2>Endangered</h2>
                         <p>An unfinished hack-and-slash game developed in Unreal Engine by a team of two.</p>
-                        <a class="text-link" href="endangered-screenshot.png" aria-label="View screenshot for Endangered">View screenshot <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="endangered-screenshot.png">View screenshot →</a>
                     </div>
                 </article>
             </div>
-            <nav class="project-pagination" aria-label="Project pages" hidden></nav>
+            <nav class="project-pagination" hidden></nav>
         </section>
     </main>
 </body>

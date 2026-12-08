@@ -19,20 +19,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="art.html">Art</a>
                 <a href="technical-hobbies.html">Technical Hobbies</a>
                 <a href="about.html">About</a>
-                <a href="contact.html" aria-current="page">Contact</a>
+                <a href="contact.html" class="is-current">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -40,7 +40,7 @@
     </header>
 
     <main id="main">
-        <section class="hero contact-hero" aria-labelledby="contact-heading">
+        <section class="hero contact-hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="contact-heading">Contact</h1>
@@ -55,12 +55,12 @@
 
         <div class="container section">
             <div class="contact-layout">
-                <section class="contact-intro" aria-labelledby="get-in-touch-heading">
+                <section class="contact-intro">
                     <h2 id="get-in-touch-heading">Get in Touch</h2>
                     <p>I’d love to hear about work opportunities, collaborations, or shared interests in technology, games, and art.</p>
                 </section>
 
-                <section class="contact-panel" aria-labelledby="message-heading">
+                <section class="contact-panel">
                     <h2 id="message-heading">Send a Message</h2>
                     <form class="contact-form" hidden>
                         <div class="contact-field">
@@ -79,7 +79,7 @@
                             <label for="contact-message">Message</label>
                             <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here" required></textarea>
                         </div>
-                        <button class="button contact-submit" type="submit" aria-describedby="contact-note">Open email draft</button>
+                        <button class="button contact-submit" type="submit">Open email draft</button>
                         <p class="contact-note" id="contact-note">Opens your email app so you can review and send the message.</p>
                     </form>
                     <noscript><p class="contact-note">Use the email address below to get in touch.</p></noscript>
@@ -87,7 +87,7 @@
                 <img class="contact-photo" src="contact-lake.webp" width="900" height="750" alt="A quiet forest lake reflecting the sunset" loading="lazy">
             </div>
 
-            <section class="direct-contact" aria-labelledby="direct-heading">
+            <section class="direct-contact">
                 <h2 id="direct-heading">Email me directly</h2>
                 <a class="text-link direct-email" href="mailto:asaha020@edu.xamk.fi">asaha020@edu.xamk.fi</a>
             </section>

@@ -19,9 +19,9 @@
                 Portfolio
             </a>
 
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-                <a href="index.html" aria-current="page">Home</a>
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
+                <a href="index.html" class="is-current">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="art.html">Art</a>
                 <a href="#technical-hobbies">Technical Hobbies</a>
@@ -29,11 +29,11 @@
                 <a href="contact.html">Contact</a>
             </nav>
 
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -41,7 +41,7 @@
     </header>
 
     <main id="main">
-        <section class="hero" aria-labelledby="intro-heading">
+        <section class="hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="intro-heading">Portfolio introduction</h1>
@@ -55,11 +55,11 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="portfolio-heading">
+        <section class="section">
             <div class="container">
                 <div class="section-heading">
                     <h2 id="portfolio-heading">Featured projects</h2>
-                    <a class="text-link" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="projects.html">View all projects →</a>
                 </div>
                 <div class="split-section">
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus.</p>
@@ -72,7 +72,7 @@
                             <div class="collection-copy">
                                 <h3>Game Project</h3>
                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                                <a class="text-link" href="grandmas-cottage.html">View project <span aria-hidden="true">→</span></a>
+                                <a class="text-link" href="grandmas-cottage.html">View project →</a>
                             </div>
                         </article>
                         <article class="collection-card">
@@ -83,7 +83,7 @@
                             <div class="collection-copy">
                                 <h3>Art</h3>
                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                                <a class="text-link" href="art.html">View art <span aria-hidden="true">→</span></a>
+                                <a class="text-link" href="art.html">View art →</a>
                             </div>
                         </article>
                         <article class="collection-card">
@@ -94,7 +94,7 @@
                             <div class="collection-copy">
                                 <h3>PC Build</h3>
                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                                <a class="text-link" href="technical-hobbies.html#pc-building">View project <span aria-hidden="true">→</span></a>
+                                <a class="text-link" href="technical-hobbies.html#pc-building">View project →</a>
                             </div>
                         </article>
                     </div>
@@ -102,11 +102,11 @@
             </div>
         </section>
 
-        <section class="section hobbies" id="technical-hobbies" aria-labelledby="hobbies-heading">
+        <section class="section hobbies" id="technical-hobbies">
             <div class="container">
                 <div class="section-heading">
                     <h2 id="hobbies-heading">Technical hobbies</h2>
-                    <a class="text-link" href="technical-hobbies.html">Explore all technical hobbies <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="technical-hobbies.html">Explore all technical hobbies →</a>
                 </div>
                 <div class="split-section">
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel augue interdum feugiat.</p>
@@ -132,9 +132,9 @@
             </div>
         </section>
 
-        <section class="section" id="about" aria-labelledby="about-heading">
+        <section class="section" id="about">
             <div class="container about-inner">
-                <div class="portrait-placeholder" aria-hidden="true">Portrait placeholder</div>
+                <img class="about-portrait" src="about-dog.webp" width="820" height="1110" alt="A white dog sitting among autumn leaves" loading="lazy">
                 <div class="about-copy">
                     <h2 id="about-heading">About me</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse faucibus interdum posuere lorem ipsum dolor sit amet. Integer vitae justo vel augue interdum feugiat.</p>

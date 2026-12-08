@@ -11,13 +11,11 @@ try {
 
 document.addEventListener("DOMContentLoaded", () => {
     const toggle = document.querySelector(".theme-toggle");
-    toggle.setAttribute("aria-pressed", String(pageRoot.dataset.theme === "dark"));
     toggle.hidden = false;
 
     toggle.addEventListener("click", () => {
         const theme = pageRoot.dataset.theme === "dark" ? "light" : "dark";
         pageRoot.dataset.theme = theme;
-        toggle.setAttribute("aria-pressed", String(theme === "dark"));
 
         try {
             localStorage.setItem(themeStorageKey, theme);
@@ -31,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const mobileLayout = window.matchMedia("(max-width: 56rem)");
 
     function collapseMenu() {
-        menu.setAttribute("aria-expanded", "false");
+        menu.classList.remove("is-open");
     }
 
     function updateMenu() {
@@ -40,8 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     menu.addEventListener("click", () => {
-        const expanded = menu.getAttribute("aria-expanded") === "true";
-        menu.setAttribute("aria-expanded", String(!expanded));
+        menu.classList.toggle("is-open");
     });
     navigation.addEventListener("click", (event) => {
         if (event.target.closest("a")) {
@@ -49,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
     menu.closest(".site-header").addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+        if (event.key === "Escape" && menu.classList.contains("is-open")) {
             collapseMenu();
             menu.focus();
         }

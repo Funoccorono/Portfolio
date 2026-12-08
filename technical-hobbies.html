@@ -18,20 +18,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="art.html">Art</a>
-                <a href="technical-hobbies.html" aria-current="page">Technical Hobbies</a>
+                <a href="technical-hobbies.html" class="is-current">Technical Hobbies</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -39,7 +39,7 @@
     </header>
 
     <main id="main">
-        <section class="hero technical-hero" aria-labelledby="technical-heading">
+        <section class="hero technical-hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="technical-heading">Technical Hobbies</h1>
@@ -56,7 +56,7 @@
         </section>
 
         <div class="container section technical-sections">
-            <section class="technical-feature" id="pc-building" aria-labelledby="hardware-heading">
+            <section class="technical-feature" id="pc-building">
                 <div class="technical-copy">
                     <h2 id="hardware-heading">Hardware Knowledge</h2>
                     <p>Building a PC starts with choosing parts that suit the workload and work together. The build itself brings in cable routing, airflow, and checking that the system is stable.</p>
@@ -65,7 +65,7 @@
                 <img class="technical-photo hardware-photo" src="hobbies-hardware.webp" width="1200" height="800" alt="Graphics card, processor, and memory laid out on a work mat" loading="lazy">
             </section>
 
-            <section class="technical-feature technical-band" id="home-server" aria-labelledby="server-heading">
+            <section class="technical-feature technical-band" id="home-server">
                 <div class="technical-copy">
                     <h2 id="server-heading">Turning an Old Laptop into a Home Server</h2>
                     <p>An old laptop can be a starting point for a small home server. This example covers the questions a build log could answer, from choosing a Linux distribution to deciding which services to run.</p>
@@ -77,12 +77,12 @@
                 </div>
             </section>
 
-            <section class="technical-topics" aria-labelledby="topics-heading">
+            <section class="technical-topics">
                 <div class="technical-copy">
                     <h2 id="topics-heading">Topics I Explore</h2>
                     <p>Areas for notes, experiments, and things to try next.</p>
                 </div>
-                <ul class="technical-tags" aria-label="Technical topics">
+                <ul class="technical-tags">
                     <li>PC Hardware</li>
                     <li>Home Servers</li>
                     <li>Linux</li>
@@ -90,7 +90,7 @@
                 </ul>
             </section>
 
-            <section class="technical-band technical-experiments" aria-labelledby="experiments-heading">
+            <section class="technical-band technical-experiments">
                 <div class="experiments-intro">
                     <div class="technical-copy">
                         <h2 id="experiments-heading">Recent Experiments</h2>

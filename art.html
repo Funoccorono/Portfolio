@@ -20,20 +20,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
-                <a href="art.html" aria-current="page">Art</a>
+                <a href="art.html" class="is-current">Art</a>
                 <a href="technical-hobbies.html">Technical Hobbies</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -41,7 +41,7 @@
     </header>
 
     <main id="main">
-        <section class="hero" aria-labelledby="art-heading">
+        <section class="hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
                     <h1 id="art-heading">Art Gallery</h1>
@@ -54,20 +54,20 @@
             </div>
         </section>
 
-        <section class="container section" id="gallery" aria-labelledby="gallery-heading">
+        <section class="container section" id="gallery">
             <div class="art-gallery-heading">
                 <h2 id="gallery-heading">Gallery</h2>
-                <div class="category-filters" role="group" aria-label="Filter artwork" hidden>
-                    <button type="button" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" data-filter="digital" aria-pressed="false">Digital</button>
-                    <button type="button" data-filter="3d" aria-pressed="false">3D</button>
+                <div class="category-filters" hidden>
+                    <button type="button" data-filter="all" class="is-active">All</button>
+                    <button type="button" data-filter="digital">Digital</button>
+                    <button type="button" data-filter="3d">3D</button>
                 </div>
-                <p class="art-count" role="status">4 artworks</p>
+                <output class="art-count">4 artworks</output>
             </div>
 
             <div class="art-grid">
                 <article class="art-card" data-category="3d">
-                    <a data-image-viewer class="art-thumbnail" href="autumn-deer.png" aria-labelledby="autumn-deer-title">
+                    <a data-image-viewer class="art-thumbnail" href="autumn-deer.png">
                         <img src="art-thumbnails/autumn-deer.webp" width="540" height="309" alt="Geometric deer among orange trees in an autumn forest" loading="lazy">
                     </a>
                     <div class="art-card-copy">
@@ -76,7 +76,7 @@
                     </div>
                 </article>
                 <article class="art-card" data-category="digital">
-                    <a data-image-viewer class="art-thumbnail" href="winter-mountains.png" aria-labelledby="winter-mountains-title">
+                    <a data-image-viewer class="art-thumbnail" href="winter-mountains.png">
                         <img src="art-thumbnails/winter-mountains.webp" width="540" height="304" alt="A wolf crossing a snowy ridge beneath a crescent moon" loading="lazy">
                     </a>
                     <div class="art-card-copy">
@@ -85,7 +85,7 @@
                     </div>
                 </article>
                 <article class="art-card" data-category="digital">
-                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="elder-terraneck.png" aria-labelledby="forest-creature-title">
+                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="elder-terraneck.png">
                         <img src="art-thumbnails/forest-creature.webp" width="540" height="392" alt="A reclining fantasy creature with blossom-covered antlers and a leafy tail" loading="lazy">
                     </a>
                     <div class="art-card-copy">
@@ -94,7 +94,7 @@
                     </div>
                 </article>
                 <article class="art-card" data-category="digital">
-                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="wolvden-1.png" aria-labelledby="canine-study-title">
+                    <a data-image-viewer class="art-thumbnail art-thumbnail-contained" href="wolvden-1.png">
                         <img src="art-thumbnails/canine-study.webp" width="540" height="508" alt="A seated red-and-white canine with a curled tail" loading="lazy">
                     </a>
                     <div class="art-card-copy">
@@ -107,12 +107,12 @@
         </section>
     </main>
 
-    <dialog class="image-viewer" aria-labelledby="image-viewer-title">
+    <dialog class="image-viewer">
         <div class="image-viewer-panel">
             <div class="image-viewer-header">
                 <h2 id="image-viewer-title">Artwork</h2>
                 <a class="text-link image-viewer-original" target="_blank" rel="noopener">Open original</a>
-                <button class="image-viewer-close" type="button" aria-label="Close artwork" autofocus><span aria-hidden="true">×</span></button>
+                <button class="image-viewer-close" type="button" title="Close artwork" autofocus>×</button>
             </div>
             <div class="image-viewer-image">
                 <img alt="">

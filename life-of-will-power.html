@@ -19,20 +19,20 @@
                 <img src="favicon.png" width="32" height="32" alt="">
                 Portfolio
             </a>
-            <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-            <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <button class="nav-toggle" type="button" hidden>Menu</button>
+            <nav class="site-nav" id="site-navigation">
                 <a href="index.html">Home</a>
-                <a href="projects.html" aria-current="location">Projects</a>
+                <a href="projects.html" class="is-current">Projects</a>
                 <a href="art.html">Art</a>
                 <a href="technical-hobbies.html">Technical Hobbies</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-                <span class="theme-option-face" aria-hidden="true">
+            <button class="theme-toggle" type="button" title="Toggle dark mode" hidden>
+                <span class="theme-option-face">
                     <span class="theme-icon-sun"></span>
                 </span>
-                <span class="theme-option-face" aria-hidden="true">
+                <span class="theme-option-face">
                     <span class="theme-icon-moon"></span>
                 </span>
             </button>
@@ -40,7 +40,7 @@
     </header>
 
     <main class="container section project-report-page" id="main" lang="fi">
-        <a class="text-link project-back" href="projects.html"><span aria-hidden="true">←</span> Kaikki projektit</a>
+        <a class="text-link project-back" href="projects.html">← Kaikki projektit</a>
         <h1>The Life of Will Power</h1>
 
         <section class="report-section">
@@ -127,12 +127,12 @@
         <a href="https://www.deviantart.com/funoccorono">DeviantArt</a>
     </footer>
 
-    <dialog class="image-viewer" aria-labelledby="image-viewer-title" lang="fi">
+    <dialog class="image-viewer" lang="fi">
         <div class="image-viewer-panel">
             <div class="image-viewer-header">
                 <h2 id="image-viewer-title">Kuva</h2>
                 <a class="text-link image-viewer-original" target="_blank" rel="noopener">Avaa alkuperäinen</a>
-                <button class="image-viewer-close" type="button" aria-label="Sulje kuva" autofocus><span aria-hidden="true">×</span></button>
+                <button class="image-viewer-close" type="button" title="Sulje kuva" autofocus>×</button>
             </div>
             <div class="image-viewer-image">
                 <img alt="">

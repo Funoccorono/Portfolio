@@ -38,13 +38,12 @@ function showScreenshot(index) {
     count.textContent = `${current + 1} / ${thumbnails.length}`;
 
     for (const item of thumbnails) {
-        item.setAttribute("aria-pressed", String(item === thumbnail));
+        item.classList.toggle("is-active", item === thumbnail);
     }
 
     if (outgoing) {
         outgoing.className = "gallery-outgoing";
         outgoing.alt = "";
-        outgoing.setAttribute("aria-hidden", "true");
         outgoing.style.left = `${-direction * 100}%`;
         slides.append(outgoing);
         slideAnimation = slides.animate(

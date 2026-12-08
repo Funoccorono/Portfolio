@@ -54,10 +54,8 @@ function renderProjects(focusPage = false) {
         const button = document.createElement("button");
         button.type = "button";
         button.textContent = String(number);
-        button.setAttribute("aria-label", `Page ${number}`);
-        if (number === pageNumber) {
-            button.setAttribute("aria-current", "page");
-        }
+        button.title = `Page ${number}`;
+        button.classList.toggle("is-current", number === pageNumber);
         button.addEventListener("click", () => {
             pageNumber = number;
             renderProjects(true);
@@ -75,7 +73,7 @@ for (const filter of filters) {
         activeFilter = filter.dataset.filter;
         pageNumber = 1;
         for (const button of filters) {
-            button.setAttribute("aria-pressed", String(button === filter));
+            button.classList.toggle("is-active", button === filter);
         }
         renderProjects();
     });

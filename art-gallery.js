@@ -13,7 +13,7 @@ function filterArt(selected) {
         visibleCount += Number(visible);
     }
     for (const button of artFilters.querySelectorAll("button")) {
-        button.setAttribute("aria-pressed", String(button === selected));
+        button.classList.toggle("is-active", button === selected);
     }
     artCount.textContent = `${visibleCount} ${visibleCount === 1 ? "artwork" : "artworks"}`;
 }
